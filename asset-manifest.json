@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/AR-Webstore-1/static/css/main.24d1eb8d.css",
+    "main.js": "/AR-Webstore-1/static/js/main.f372de1d.js",
+    "static/media/pot.glb": "/AR-Webstore-1/static/media/pot.3058ceaef802dd68a67c.glb",
+    "static/media/car.usdz": "/AR-Webstore-1/static/media/car.c1ae3b3b3ad821913c28.usdz",
+    "static/media/car.glb": "/AR-Webstore-1/static/media/car.34c134a1368cdfadf86c.glb",
+    "static/media/Painting.usdz": "/AR-Webstore-1/static/media/Painting.5af071606bac66a79d83.usdz",
+    "static/media/OfficeChair.glb": "/AR-Webstore-1/static/media/OfficeChair.7365db83884290d35a94.glb",
+    "static/media/sheenchair.usdz": "/AR-Webstore-1/static/media/sheenchair.70a86a42ce3305c90fcc.usdz",
+    "static/media/sheenchair.glb": "/AR-Webstore-1/static/media/sheenchair.cccef135a68bd6991cb1.glb",
+    "static/media/Painting.glb": "/AR-Webstore-1/static/media/Painting.795b80f5713e1e052bac.glb",
+    "static/media/pot.usdz": "/AR-Webstore-1/static/media/pot.b6ba0465a031fa9f21bc.usdz",
+    "static/media/Car1.glb": "/AR-Webstore-1/static/media/Car1.97f0100d04aac686b48c.glb",
+    "static/media/Car1.usdz": "/AR-Webstore-1/static/media/Car1.a4176901a4b49cc2f32b.usdz",
+    "static/media/bg5.jpg": "/AR-Webstore-1/static/media/bg5.fbdc992775d0c0221c95.jpg",
+    "static/media/OfficeChair.usdz": "/AR-Webstore-1/static/media/OfficeChair.1461ca197c0df90c5847.usdz",
+    "static/media/bg2.jpg": "/AR-Webstore-1/static/media/bg2.8efcb46000d9847d2e75.jpg",
+    "index.html": "/AR-Webstore-1/index.html",
+    "main.24d1eb8d.css.map": "/AR-Webstore-1/static/css/main.24d1eb8d.css.map",
+    "main.f372de1d.js.map": "/AR-Webstore-1/static/js/main.f372de1d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.24d1eb8d.css",
+    "static/js/main.f372de1d.js"
+  ]
+}

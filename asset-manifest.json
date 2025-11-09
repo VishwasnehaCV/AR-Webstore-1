@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/AR-Webstore-1/static/css/main.24d1eb8d.css",
-    "main.js": "/AR-Webstore-1/static/js/main.f372de1d.js",
+    "main.js": "/AR-Webstore-1/static/js/main.8d18623c.js",
     "static/media/pot.glb": "/AR-Webstore-1/static/media/pot.3058ceaef802dd68a67c.glb",
     "static/media/car.usdz": "/AR-Webstore-1/static/media/car.c1ae3b3b3ad821913c28.usdz",
     "static/media/car.glb": "/AR-Webstore-1/static/media/car.34c134a1368cdfadf86c.glb",
@@ -18,10 +18,10 @@
     "static/media/bg2.jpg": "/AR-Webstore-1/static/media/bg2.8efcb46000d9847d2e75.jpg",
     "index.html": "/AR-Webstore-1/index.html",
     "main.24d1eb8d.css.map": "/AR-Webstore-1/static/css/main.24d1eb8d.css.map",
-    "main.f372de1d.js.map": "/AR-Webstore-1/static/js/main.f372de1d.js.map"
+    "main.8d18623c.js.map": "/AR-Webstore-1/static/js/main.8d18623c.js.map"
   },
   "entrypoints": [
     "static/css/main.24d1eb8d.css",
-    "static/js/main.f372de1d.js"
+    "static/js/main.8d18623c.js"
   ]
 }
